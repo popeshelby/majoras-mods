@@ -1,5 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 /* temp img styles */
+/* #3B1F5C - Header, footer, headings */
+/* #E8B931 - Buttons, accents */
+/* #F7F5F0 - Page background */
+/* #222222 - Body text */
+/* Press Start 2P - Google Fonts - Headings */
+/* Roboto - Google Fonts - Body */
 img {
     width: auto;
     height: 100px;
+}
+body {
+    background-color: #F7F5F0;
+    font-family: 'Roboto', sans-serif;
+    color: #222222;
+}
+header {
+    background-color: #3B1F5C;
+    display: flex;
+    max-height: 150px;
+    font-family: 'Press Start 2P', cursive;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+#logo-link img {
+    width: 125px;
+    height: auto;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding-right: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: #E8B931;
+    font-size: 14px;
+    text-shadow: 4px 4px 5px #000000;
+}
+nav a:hover {
+    color: #8e7ca1;
+}
+
+
+#hero-img {
+    position: relative;
+    margin-top: 30px;
+}
+#hero-img h1 {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: clamp(24px, 4vw, 48px);
+    color: #3B1F5C;
+    text-shadow: 2px 2px 3px #222222a4;
+    text-align: center;
+    margin-top: 20px;
+    
+}
+#hero-img img {
+    display: block;
+    width: 70%;
+    height: auto;
+    max-height: 500px;
+    margin: 0 auto;
+    opacity: 0.1;
+}
+
+.intro-box {
+    display: flex;
+    margin: 30px;
+    padding: 10px;
+    background-color: #e8ba31d0;
+    border-radius: 15px;
+    box-shadow: 2px 2px 3px #222222;
+}
+.intro-box h3 {
+     --pixel: 8px;
+    --p2: calc(var(--pixel) * 2);
+    --p3: calc(var(--pixel) * 3);
+    --border-size: 4px;
+    --border-color: #5e2973;
+
+    background-color: #89769b;
+    padding: 40px;
+    margin: 0 auto;
+    width: 50%;
+    text-align: center;
+    align-self: center;
+    text-shadow: 1px 1px 2px #222222a4;
+    position: relative;
+
+    --pixel-shape: polygon(
+        /* Top-left */
+        0 var(--p3),
+        var(--pixel) var(--p3),
+        var(--pixel) var(--p2),
+        var(--p2) var(--p2),
+        var(--p2) var(--pixel),
+        var(--p3) var(--pixel),
+        var(--p3) 0,
+
+        /* Top-right */
+        calc(100% - var(--p3)) 0,
+        calc(100% - var(--p3)) var(--pixel),
+        calc(100% - var(--p2)) var(--pixel),
+        calc(100% - var(--p2)) var(--p2),
+        calc(100% - var(--pixel)) var(--p2),
+        calc(100% - var(--pixel)) var(--p3),
+        100% var(--p3),
+
+        /* Bottom-right */
+        100% calc(100% - var(--p3)),
+        calc(100% - var(--pixel)) calc(100% - var(--p3)),
+        calc(100% - var(--pixel)) calc(100% - var(--p2)),
+        calc(100% - var(--p2)) calc(100% - var(--p2)),
+        calc(100% - var(--p2)) calc(100% - var(--pixel)),
+        calc(100% - var(--p3)) calc(100% - var(--pixel)),
+        calc(100% - var(--p3)) 100%,
+
+        /* Bottom-left */
+        var(--p3) 100%,
+        var(--p3) calc(100% - var(--pixel)),
+        var(--p2) calc(100% - var(--pixel)),
+        var(--p2) calc(100% - var(--p2)),
+        var(--pixel) calc(100% - var(--p2)),
+        var(--pixel) calc(100% - var(--p3)),
+        0 calc(100% - var(--p3))
+    );
+
+    clip-path: var(--pixel-shape);
+}
+h3::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--border-color);
+    pointer-events: none;
+
+    --b: var(--border-size);
+    --s1: calc(var(--pixel) + var(--b));
+    --s2: calc(var(--p2) + var(--b));
+    --s3: calc(var(--p3) + var(--b));
+
+    clip-path: polygon(evenodd,
+        /* Outer rectangle */
+        0 0,
+        100% 0,
+        100% 100%,
+        0 100%,
+        0 0,
+
+        /* Inner top-left */
+        var(--b) var(--s3),
+        var(--s1) var(--s3),
+        var(--s1) var(--s2),
+        var(--s2) var(--s2),
+        var(--s2) var(--s1),
+        var(--s3) var(--s1),
+        var(--s3) var(--b),
+
+        /* Inner top-right */
+        calc(100% - var(--s3)) var(--b),
+        calc(100% - var(--s3)) var(--s1),
+        calc(100% - var(--s2)) var(--s1),
+        calc(100% - var(--s2)) var(--s2),
+        calc(100% - var(--s1)) var(--s2),
+        calc(100% - var(--s1)) var(--s3),
+        calc(100% - var(--b)) var(--s3),
+
+        /* Inner bottom-right */
+        calc(100% - var(--b)) calc(100% - var(--s3)),
+        calc(100% - var(--s1)) calc(100% - var(--s3)),
+        calc(100% - var(--s1)) calc(100% - var(--s2)),
+        calc(100% - var(--s2)) calc(100% - var(--s2)),
+        calc(100% - var(--s2)) calc(100% - var(--s1)),
+        calc(100% - var(--s3)) calc(100% - var(--s1)),
+        calc(100% - var(--s3)) calc(100% - var(--b)),
+
+        /* Inner bottom-left */
+        var(--s3) calc(100% - var(--b)),
+        var(--s3) calc(100% - var(--s1)),
+        var(--s2) calc(100% - var(--s1)),
+        var(--s2) calc(100% - var(--s2)),
+        var(--s1) calc(100% - var(--s2)),
+        var(--s1) calc(100% - var(--s3)),
+        var(--b) calc(100% - var(--s3)),
+        var(--b) var(--s3),
+
+        0 0
+    );
+}
+.intro-box img {
+    text-align: center;
+    align-self: center;
+    width: 300px;
+    height: auto;
+    flex-shrink: 0;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+
+.why-box {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 40px;
+}
+
+
+footer {
+    background-color: #3B1F5C;
+    display: flex;
+    max-height: 120px;
+    font-family: 'Press Start 2P', cursive;
 }
