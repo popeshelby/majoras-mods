@@ -83,7 +83,7 @@ nav a:hover {
      --pixel: 8px;
     --p2: calc(var(--pixel) * 2);
     --p3: calc(var(--pixel) * 3);
-    --border-size: 4px;
+    --border-size: 6px;
     --border-color: #5e2973;
 
     background-color: #89769b;
