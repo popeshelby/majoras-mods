@@ -40,9 +40,12 @@ nav a {
     color: #E8B931;
     font-size: 14px;
     text-shadow: 4px 4px 5px #000000;
+    transition: 0.6s ease;
 }
 nav a:hover {
     color: #8e7ca1;
+    transform: scale(1.2);
+    transition: transform 0.6s ease;
 }
 
 
@@ -210,6 +213,72 @@ h3::before {
     display: flex;
     justify-content: space-evenly;
     padding: 40px;
+}
+.hover-box {
+    position: relative;
+    width: 250px;
+    height: 200px;
+    background-color: #3d1f5c;
+    border: 5px solid #f1c654;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    cursor: pointer;
+}
+.main-text {
+    position: absolute;
+    top: 72%;
+    left: 50%;
+    z-index: 2;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    color: #f1c654;
+    margin: 0;
+    white-space: nowrap;
+    transition: 0.5s ease;
+}
+.description {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+    transform: translateY(-30%);
+    color: rgb(207, 179, 232);
+    font-size: 20px;
+    margin: 0;
+    opacity: 0;
+    transition: 0.5s ease;
+}
+.hover-img {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: 90px;
+    height: auto;
+    transform: translate(-50%, -50%);
+    opacity: 1;
+    z-index: 0;
+    transition: 0.6s ease;
+}
+.hover-box:hover .hover-img,
+.hover-box:focus .hover-img {
+    top: 40%;
+    transform: translate(-50%, -50%) scale(1.6);
+    opacity: 0.15;
+}
+.hover-box:hover .main-text,
+.hover-box:focus .main-text {
+    top: 75%;
+    font-size: 25px;
+}
+.hover-box:hover .description,
+.hover-box:focus .description {
+    opacity: 1;
+    transform: translateY(-50%);
+    transition-delay: 0.15s;
 }
 
 
