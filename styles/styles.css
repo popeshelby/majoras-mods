@@ -281,10 +281,35 @@ h3::before {
     transition-delay: 0.15s;
 }
 
+.services-box {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px;
+}
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 50px;
+    text-decoration: none;
+    color: #f1c654;
+    background-color: #757179;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+.button:hover {
+    background-color: #f1c654;
+    color: #757179;
+}
 
 footer {
     background-color: #3B1F5C;
     display: flex;
-    max-height: 120px;
+    justify-content: center;
+    align-items: flex-end;
+    height: 120px;
     font-family: 'Press Start 2P', cursive;
 }
